@@ -30,6 +30,7 @@ public class Main {
 
             do {
                 System.out.println("\n=== MENU ===");
+                System.out.println("\n____________");
                 System.out.println("1 - Cadastrar OS");
                 System.out.println("2 - Listar OS");
                 System.out.println("3 - Atualizar OS");
